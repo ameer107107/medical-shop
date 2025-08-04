@@ -1,0 +1,60 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem;
+  background-color: #e6f4f1;
+  flex-wrap: wrap;
+}
+
+.text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.text h1 {
+  font-size: 2rem;
+  color: #195e59;
+  margin-bottom: 1rem;
+}
+
+.text button {
+  background-color: #195e59;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.text button:hover {
+  background-color: #2b7c74;
+}
+
+.a {
+  color: white;
+  text-decoration: none;
+}
+
+.image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .image {
+    display: none; /* 🚫 إخفاء الصورة في الهواتف */
+  }
+
+  .text h1 {
+    font-size: 1.5rem;
+  }
+}

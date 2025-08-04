@@ -1,0 +1,23 @@
+.features {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #daf0eb;
+  padding: 1rem;
+  font-weight: bold;
+  color: #195e59;
+  flex-wrap: wrap;
+  gap: 1rem;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+/* للهواتف والشاشات الصغيرة */
+@media (max-width: 768px) {
+  .features {
+    flex-direction: column;
+    padding: 2rem 1rem;
+    gap: 1.5rem;
+    font-size: 1rem;
+  }
+}

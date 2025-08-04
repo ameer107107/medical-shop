@@ -1,0 +1,72 @@
+{
+    "title": "Medical Shop",
+    "nav": {
+        "home": "Home",
+        "about": "About",
+        "products": "Products",
+        "contact": "Contact Us"
+    },
+    "features": {
+        "shipping": "Fast Shipping",
+        "quality": "High quality",
+        "support": "Online Support"
+    },
+    "rights": "All rights reserved.",
+    "gallery": {
+        "title": "Our Store in Action",
+        "medicalStoreAlt": "Medical Store",
+        "equipmentAlt": "Equipment",
+        "teamAlt": "Team"
+    },
+    "hero": {
+        "titlePart1": "Everything you need",
+        "titlePart2": "from tools with quality and trust",
+        "exploreButton": "Explore Products",
+        "imageAlt": "Stethoscope"
+    },
+    "latestProduct": {
+        "title": "New Medical Products",
+        "description": "We provide the latest digital medical tools with trusted quality. Discover new arrivals including digital thermometers, face masks, and more.",
+        "imageAlt": "New Product"
+    },
+    "whyChooseUs": {
+        "title": "Why Choose Us",
+        "highQuality": {
+            "title": "High Quality",
+            "description": "We offer premium medical products from trusted brands."
+        },
+        "fastDelivery": {
+            "title": "Fast Delivery",
+            "description": "Get your orders within 72 hours anywhere you are."
+        },
+        "securePackaging": {
+            "title": "Secure Packaging",
+            "description": "We ensure safe and professional product packaging."
+        },
+        "warranty": {
+            "title": "Warranty",
+            "description": "All products are covered with a valid warranty."
+        }
+    },
+    "welcome": "Welcome to our website",
+    "about_title": "About Us",
+    "about_intro": "We Al-Hamd Medical Supplies We provide you with all the medical equipment and general supplies you need for clinics and health centers, at reasonable prices and high quality. Our headquarters are (Baghdad - Al-Saadoun - Al-Mashjar Street)",
+    "our_mission": "Our Mission",
+    "our_mission_text": "To provide accessible, affordable, and reliable medical products that support hospitals, clinics, and individuals in maintaining a healthy lifestyle.",
+    "what_we_offer": "What We Offer",
+    "offer_equipment": "Certified medical equipment",
+    "offer_support": "Responsive customer support",
+    "offer_warranty": "Warranty-backed products",
+    "our_vision": "Our Vision",
+    "our_vision_text": "To be the most trusted online provider of medical supplies in the region, setting standards for quality and service."
+,  
+"contact_title": "Contact Us",
+"contact_intro": "We'd love to hear from you. Reach out to us via the following methods:",
+"email": "Ahmedfo2@yahoo.com",
+"phone": "+964 790 173 7635"
+, "products_coming": "Coming soon ...!"
+
+,"products_title": "Products"
+
+
+}

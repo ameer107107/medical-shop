@@ -1,0 +1,68 @@
+.container {
+  background-color: #f9f9f9;
+  color: #1f2937;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+.main {
+  flex: 1;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.heading {
+  font-size: 2.6rem;
+  margin-bottom: 15px;
+  color: #0f172a;
+}
+
+.intro {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+}
+
+.contactInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 40px;
+  align-items: center;
+}
+
+.infoItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.1rem;
+}
+
+.icon {
+  font-size: 1.4rem;
+  color: #1d4ed8;
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.socialIcon {
+  font-size: 2rem;
+  color: #1d4ed8;
+  transition: 0.3s;
+}
+
+.socialIcon:hover {
+  color: #2563eb;
+}

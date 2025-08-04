@@ -1,0 +1,100 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #e6f4f1;
+  position: relative;
+  z-index: 10;
+}
+
+/* الشعار */
+.logo {
+  font-weight: bold;
+  font-size: 24px;
+  color: #195e59;
+}
+
+/* زر القائمة على الهاتف */
+.menuIcon {
+  display: none;
+  font-size: 2rem;
+  color: #195e59;
+  cursor: pointer;
+}
+
+/* روابط التنقل */
+.links {
+  display: flex;
+  gap: 16px;
+}
+
+.link {
+  color: #195e59;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px 12px;
+  transition: background 0.3s, color 0.3s;
+  border-radius: 6px;
+}
+
+.link:hover {
+  background-color: #195e59;
+  color: #ffffff;
+}
+
+/* مبدل اللغة */
+.langSwitcher {
+  margin-left: 1rem;
+}
+
+.langSwitcher button {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #ccc;
+  background-color: transparent;
+  cursor: pointer;
+  font-size: 0.9rem;
+  border-radius: 4px;
+  color: #195e59;
+  transition: background 0.3s, color 0.3s;
+}
+
+.langSwitcher button:hover {
+  background-color: #195e59;
+  color: #ffffff;
+}
+
+/* ===== Responsive Styles ===== */
+@media (max-width: 768px) {
+  .menuIcon {
+    display: block;
+  }
+
+  .links {
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 250px;
+    height: 100vh;
+    background-color: #e6f4f1;
+    padding: 2rem 1rem;
+    transition: right 0.3s ease-in-out;
+    box-shadow: -2px 0 8px rgba(0, 0, 0, 0.1);
+    z-index: 99;
+  }
+
+  .links.active {
+    right: 0;
+  }
+
+  .link {
+    padding: 12px;
+    margin: 8px 0;
+    font-size: 18px;
+  }
+
+  .langSwitcher {
+    margin-top: 1rem;
+  }
+}

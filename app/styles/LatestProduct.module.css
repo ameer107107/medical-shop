@@ -1,0 +1,22 @@
+.latest {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f0fdfb;
+  padding: 2rem;
+}
+.content {
+  max-width: 60%;
+}
+.content h2 {
+  color: #195e59;
+  font-size: 24px;
+  margin-bottom: 1rem;
+}
+.content p {
+  color: #2b7c74;
+  font-size: 16px;
+}
+.image img {
+  border-radius: 10px;
+}

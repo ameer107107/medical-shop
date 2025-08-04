@@ -1,0 +1,24 @@
+.offers {
+    padding: 50px 20px;
+    background-color: #daf0eb;
+    text-align: center;
+  }
+  
+  .offerBox {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    display: inline-block;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  
+  .offerBox p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+  }
+  
+  .offerBox span {
+    font-weight: bold;
+    color: #1d4ed8;
+  }
+  

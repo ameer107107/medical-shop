@@ -1,0 +1,19 @@
+.container {
+  font-family: sans-serif;
+  background: #f0fdfb;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.section {
+  padding: 4rem 2rem;
+}
+
+/* للهواتف */
+@media (max-width: 768px) {
+  .section {
+    padding: 2rem 1rem;
+  }
+}

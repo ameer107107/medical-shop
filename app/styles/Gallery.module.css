@@ -1,0 +1,33 @@
+.gallery {
+  padding: 60px 20px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.images {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.images :global(img) {
+  width: 280px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* للهواتف الصغيرة */
+@media (max-width: 480px) {
+  .images :global(img) {
+    width: 90%;
+    height: auto;
+  }
+
+  .gallery {
+    padding: 40px 10px;
+  }
+}
